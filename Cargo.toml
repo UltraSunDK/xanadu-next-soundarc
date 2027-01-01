@@ -14,7 +14,7 @@ name = "dinput8"
 crate-type = ["cdylib"]
 
 [dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
     "Win32_Graphics_Gdi",
     "Win32_Security",
